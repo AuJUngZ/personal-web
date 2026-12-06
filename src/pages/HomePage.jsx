@@ -7,6 +7,7 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import OpenSource from "@/components/OpenSource";
 import Credentials from "@/components/Credentials";
+import ClientReviews from "@/components/ClientReviews";
 import Contact from "@/components/Contact";
 
 export default function HomePage() {
@@ -26,6 +27,7 @@ export default function HomePage() {
         education={portfolioData.education}
         certifications={portfolioData.certifications}
       />
+      <ClientReviews data={portfolioData.reviews} />
       <Contact data={portfolioData.contact} />
     </>
   );

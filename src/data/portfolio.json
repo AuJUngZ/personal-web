@@ -9,6 +9,7 @@
       { "label": "Skills", "href": "#skills" },
       { "label": "Projects", "href": "#projects" },
       { "label": "Education", "href": "#education" },
+      { "label": "Reviews", "href": "#reviews" },
       { "label": "Contact", "href": "#contact" }
     ],
     "cta": {
@@ -316,6 +317,44 @@
     "items": [
       "Huawei Cloud HCCDA - Cloud Native",
       "Huawei Cloud HCCDA - Tech Essentials Certificate"
+    ]
+  },
+  "reviews": {
+    "title": "Client Reviews",
+    "description": "Summaries of written feedback from Fastwork clients.",
+    "profileUrl": "https://fastwork.co/user/natthaphong.th",
+    "rating": "5.0",
+    "items": [
+      {
+        "author": "browny",
+        "date": "2026-07-03",
+        "summary": "เข้าใจรายละเอียดของงานดี มีความเชี่ยวชาญตรงกับงานที่มอบหมาย และให้บริการดีจนลูกค้าแนะนำต่อ"
+      },
+      {
+        "author": "Kuro work",
+        "date": "2026-06-27",
+        "summary": "ให้คำปรึกษาเรื่องโปรเจกต์และสอนอย่างใจเย็น อธิบายเข้าใจง่าย ลูกค้าได้ความรู้เยอะและรู้สึกคุ้มค่า"
+      },
+      {
+        "author": "Sophon Hanboontham",
+        "date": "2026-05-29",
+        "summary": "กลับมาใช้บริการเป็นครั้งที่สอง และบอกว่าได้ประโยชน์มาก"
+      },
+      {
+        "author": "gtxvwzuz",
+        "date": "2026-02-07",
+        "summary": "ลูกค้าชื่นชมความตั้งใจและความใจเย็นในการสอน รวมถึงการอธิบายที่ลงรายละเอียด"
+      },
+      {
+        "author": "Sophon Hanboontham",
+        "date": "2025-12-27",
+        "summary": "ให้คำแนะนำตรงกับความต้องการ อธิบายให้คนไม่มีพื้นฐานเห็นภาพ และพาทำโปรเจกต์จนใช้งานจริง"
+      },
+      {
+        "author": "Nai_Agile",
+        "date": "2025-10-13",
+        "summary": "สอนทำ CI/CD Pipeline ด้วย Jenkins ให้คนไม่มีพื้นฐานเขียนโค้ดเข้าใจได้ เตรียมเนื้อหาดีและตอบคำถามได้ชัดเจน"
+      }
     ]
   },
   "contact": {
