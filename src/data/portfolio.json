@@ -9,6 +9,7 @@
       { "label": "Skills", "href": "#skills" },
       { "label": "Projects", "href": "#projects" },
       { "label": "Education", "href": "#education" },
+      { "label": "Reviews", "href": "#reviews" },
       { "label": "Contact", "href": "#contact" }
     ],
     "cta": {
@@ -316,6 +317,57 @@
     "items": [
       "Huawei Cloud HCCDA - Cloud Native",
       "Huawei Cloud HCCDA - Tech Essentials Certificate"
+    ]
+  },
+  "reviews": {
+    "title": "Client Reviews",
+    "description": "Summaries of written feedback from Fastwork clients.",
+    "profileUrl": "https://fastwork.co/user/natthaphong.th",
+    "rating": "5.0",
+    "avatars": {
+      "browny": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/cb4409e4-3488-42c9-ac81-e10dd45df7fb/profile/d3e21faf-9d19-4050-988c-c0addbfc5f71.jpg",
+      "Kuro work": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/038b0070-b082-497d-8f31-0e9e32a27e51/profile/4d3a9977-92c9-4e3d-b972-a732f425adb3.jpg",
+      "Sophon Hanboontham": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/ceff26f6-17d8-4c7a-a5cd-8011bda8d687/profile/4d6e2ca0-d7a3-486c-a23a-ff4061ea8f0d.jpg",
+      "gtxvwzuz": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/8529f760-3761-489a-8aa3-c394c78d7efd/profile/e9241af8-c67b-46f2-9d41-a97bf3b37d65.jpg",
+      "Nai_Agile": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/f9d38bed-0af5-477e-b61b-a413ccb6c972/profile/e5ce2d12-74dd-4781-a1a0-57afeac24dff.JPG"
+    },
+    "items": [
+      {
+        "author": "browny",
+        "date": "2026-07-03",
+        "rating": 5,
+        "summary": "เข้าใจรายละเอียดของงานดี มีความเชี่ยวชาญตรงกับงานที่มอบหมาย และให้บริการดีจนลูกค้าแนะนำต่อ"
+      },
+      {
+        "author": "Kuro work",
+        "date": "2026-06-27",
+        "rating": 5,
+        "summary": "ให้คำปรึกษาเรื่องโปรเจกต์และสอนอย่างใจเย็น อธิบายเข้าใจง่าย ลูกค้าได้ความรู้เยอะและรู้สึกคุ้มค่า"
+      },
+      {
+        "author": "Sophon Hanboontham",
+        "date": "2026-05-29",
+        "rating": 5,
+        "summary": "กลับมาใช้บริการเป็นครั้งที่สอง และบอกว่าได้ประโยชน์มาก"
+      },
+      {
+        "author": "gtxvwzuz",
+        "date": "2026-02-07",
+        "rating": 5,
+        "summary": "ลูกค้าชื่นชมความตั้งใจและความใจเย็นในการสอน รวมถึงการอธิบายที่ลงรายละเอียด"
+      },
+      {
+        "author": "Sophon Hanboontham",
+        "date": "2025-12-27",
+        "rating": 5,
+        "summary": "ให้คำแนะนำตรงกับความต้องการ อธิบายให้คนไม่มีพื้นฐานเห็นภาพ และพาทำโปรเจกต์จนใช้งานจริง"
+      },
+      {
+        "author": "Nai_Agile",
+        "date": "2025-10-13",
+        "rating": 5,
+        "summary": "สอนทำ CI/CD Pipeline ด้วย Jenkins ให้คนไม่มีพื้นฐานเขียนโค้ดเข้าใจได้ เตรียมเนื้อหาดีและตอบคำถามได้ชัดเจน"
+      }
     ]
   },
   "contact": {
