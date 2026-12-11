@@ -141,6 +141,12 @@
   }
 }
 
+/* Lay out all preceding sections when resolving an anchor. */
+:root:not(:has(.portfolio-sections :target)) .portfolio-sections > section:nth-of-type(n + 3) {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 650px;
+}
+
 .mermaid-diagram svg {
   width: 100%;
   height: auto;

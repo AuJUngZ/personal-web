@@ -20,28 +20,15 @@ export default function Header({ data }) {
       : "text-sm font-medium leading-normal text-muted-foreground transition-colors duration-300 hover:text-primary";
 
     if (isHashLink) {
-      if (isHomePage) {
-        return (
-          <a
-            key={link.label}
-            className={baseClasses}
-            href={link.href}
-            onClick={isMobile ? closeMenu : undefined}
-          >
-            {link.label}
-          </a>
-        );
-      }
-
       return (
-        <Link
+        <a
           key={link.label}
           className={baseClasses}
-          to={`/${link.href}`}
+          href={isHomePage ? link.href : `/${link.href}`}
           onClick={isMobile ? closeMenu : undefined}
         >
           {link.label}
-        </Link>
+        </a>
       );
     }
 

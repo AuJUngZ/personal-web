@@ -13,7 +13,7 @@ import Contact from "@/components/Contact";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="portfolio-sections">
       <Hero
         data={portfolioData.hero}
         linkedin={portfolioData.contact.socials.find((social) => social.icon === "linkedin")}
@@ -36,7 +36,7 @@ export default function HomePage() {
         <ClientReviews data={portfolioData.reviews} />
         <Contact data={portfolioData.contact} />
       </Suspense>
-    </>
+    </div>
   );
 }
 
