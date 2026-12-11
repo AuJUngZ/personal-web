@@ -46,7 +46,9 @@
       }
     ],
     "image": {
-      "src": "/image.png",
+      "src": "/headshot.webp",
+      "width": 640,
+      "height": 960,
       "alt": "Professional headshot of Natthaphong Thepphithak"
     }
   },

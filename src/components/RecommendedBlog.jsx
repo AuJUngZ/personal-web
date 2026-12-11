@@ -10,6 +10,7 @@ function formatDate(dateString) {
     year: "numeric",
     month: "short",
     day: "numeric",
+    timeZone: "UTC",
   });
 }
 
@@ -56,6 +57,8 @@ export default function RecommendedBlog() {
             <img
               src={featuredPost.coverImage}
               alt={featuredPost.title}
+              loading="lazy"
+              decoding="async"
               className="h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(15,23,42,0.05)_0%,rgba(15,23,42,0.3)_55%,rgba(15,23,42,0.72)_100%)]" />

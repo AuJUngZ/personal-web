@@ -87,7 +87,7 @@ export default function Skills({ data }) {
                       key={item.name}
                       className="flex max-w-full items-center gap-2 rounded-full border border-border bg-background px-3 py-2 text-sm font-medium text-foreground/85"
                     >
-                      {IconComponent ? <IconComponent className="size-4" /> : null}
+                      {IconComponent ? <IconComponent className="size-4" aria-hidden="true" /> : null}
                       {item.name}
                     </span>
                   );

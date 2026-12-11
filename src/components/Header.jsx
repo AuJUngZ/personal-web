@@ -62,8 +62,10 @@ export default function Header({ data }) {
       <div className="mx-auto flex min-w-0 max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-3 text-foreground">
           <img
-            src="/logo.png"
+            src="/logo.webp"
             alt={`${data.name} logo`}
+            width={40}
+            height={40}
             className="size-10 shrink-0 rounded-2xl object-cover shadow-none"
           />
           <div className="min-w-0">

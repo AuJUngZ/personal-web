@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { Outlet } from "react-router";
 import portfolioData from "@/data/portfolio.json";
 import Header from "@/components/Header";
@@ -10,7 +11,9 @@ export default function Layout() {
         <Header data={portfolioData.header} />
         <main className="min-w-0 flex-1 px-4 py-5 sm:px-8">
           <div className="layout-content-container mx-auto flex w-full min-w-0 max-w-6xl flex-col">
-            <Outlet />
+            <Suspense fallback={<p role="status">Loading…</p>}>
+              <Outlet />
+            </Suspense>
           </div>
         </main>
         <Footer data={portfolioData.footer} />
