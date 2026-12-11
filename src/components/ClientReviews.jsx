@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { useLocation } from "react-router";
 import { ArrowUpRight, Star } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Card, CardContent } from "@/components/ui/card";
@@ -69,17 +68,22 @@ function ReviewCard({ review, avatarUrl }) {
 }
 
 export default function ClientReviews({ data }) {
-  const { hash } = useLocation();
   const sectionRef = useRef(null);
+  const [isNearViewport, setIsNearViewport] = useState(false);
   const [carousel, setCarousel] = useState(null);
   const [pagination, setPagination] = useState({ page: 1, count: 1 });
   const reviews = [...data.items].sort((a, b) => b.date.localeCompare(a.date));
 
   useEffect(() => {
-    if (hash === "#reviews") {
-      sectionRef.current?.scrollIntoView();
-    }
-  }, [hash]);
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setIsNearViewport(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: "500px" });
+    observer.observe(sectionRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!carousel) return;
@@ -129,14 +133,14 @@ export default function ClientReviews({ data }) {
           </a>
         </div>
 
-        <Carousel aria-label="Fastwork reviews" opts={carouselOptions} setApi={setCarousel}>
+        <Carousel aria-label="Fastwork reviews" enabled={isNearViewport} opts={carouselOptions} setApi={setCarousel}>
           <CarouselContent viewportClassName="touch-pan-y">
             {reviews.map((review) => (
               <CarouselItem
                 key={`${review.author}-${review.date}`}
                 className="sm:basis-1/2 lg:basis-1/3"
               >
-                <ReviewCard review={review} avatarUrl={data.avatars[review.author]} />
+                <ReviewCard review={review} avatarUrl={isNearViewport ? data.avatars[review.author] : undefined} />
               </CarouselItem>
             ))}
           </CarouselContent>

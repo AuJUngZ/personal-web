@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import portfolioData from "@/data/portfolio.json";
 import Hero from "@/components/Hero";
 import QuickFacts from "@/components/QuickFacts";
@@ -12,24 +13,30 @@ import Contact from "@/components/Contact";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="portfolio-sections">
       <Hero
         data={portfolioData.hero}
         linkedin={portfolioData.contact.socials.find((social) => social.icon === "linkedin")}
       />
       <QuickFacts items={portfolioData.hero.highlights} />
-      <RecommendedBlog />
-      <OpenSource />
-      <Experience data={portfolioData.experience} />
-      <Skills data={portfolioData.skills} />
-      <Projects data={portfolioData.projects} />
-      <Credentials
-        education={portfolioData.education}
-        certifications={portfolioData.certifications}
-      />
-      <ClientReviews data={portfolioData.reviews} />
-      <Contact data={portfolioData.contact} />
-    </>
+      <Suspense>
+        <RecommendedBlog />
+        <OpenSource />
+      </Suspense>
+      <Suspense>
+        <Experience data={portfolioData.experience} />
+        <Skills data={portfolioData.skills} />
+        <Projects data={portfolioData.projects} />
+        <Credentials
+          education={portfolioData.education}
+          certifications={portfolioData.certifications}
+        />
+      </Suspense>
+      <Suspense>
+        <ClientReviews data={portfolioData.reviews} />
+        <Contact data={portfolioData.contact} />
+      </Suspense>
+    </div>
   );
 }
 

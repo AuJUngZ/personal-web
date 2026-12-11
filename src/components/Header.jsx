@@ -20,28 +20,15 @@ export default function Header({ data }) {
       : "text-sm font-medium leading-normal text-muted-foreground transition-colors duration-300 hover:text-primary";
 
     if (isHashLink) {
-      if (isHomePage) {
-        return (
-          <a
-            key={link.label}
-            className={baseClasses}
-            href={link.href}
-            onClick={isMobile ? closeMenu : undefined}
-          >
-            {link.label}
-          </a>
-        );
-      }
-
       return (
-        <Link
+        <a
           key={link.label}
           className={baseClasses}
-          to={`/${link.href}`}
+          href={isHomePage ? link.href : `/${link.href}`}
           onClick={isMobile ? closeMenu : undefined}
         >
           {link.label}
-        </Link>
+        </a>
       );
     }
 
@@ -62,8 +49,10 @@ export default function Header({ data }) {
       <div className="mx-auto flex min-w-0 max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-3 text-foreground">
           <img
-            src="/logo.png"
+            src="/logo.webp"
             alt={`${data.name} logo`}
+            width={40}
+            height={40}
             className="size-10 shrink-0 rounded-2xl object-cover shadow-none"
           />
           <div className="min-w-0">

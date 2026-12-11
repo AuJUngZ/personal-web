@@ -38,7 +38,7 @@ export default function OpenSource() {
             <div className="w-full rounded-2xl border border-white/10 bg-[#0b1526] p-5 shadow-2xl sm:p-6">
               <div className="mb-6 flex items-center gap-2 border-b border-white/10 pb-4">
                 <span className="size-2 rounded-full bg-rose-400/80" /><span className="size-2 rounded-full bg-amber-300/80" /><span className="size-2 rounded-full bg-emerald-400/80" />
-                <span className="ml-3 font-mono text-xs text-slate-500">main.tf</span>
+                <span className="ml-3 font-mono text-xs text-slate-400">main.tf</span>
               </div>
               <div className="overflow-x-auto font-mono text-xs leading-7 sm:text-sm">
                 <div><span className="text-purple-300">terraform</span> {'{'}</div>

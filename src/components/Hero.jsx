@@ -48,10 +48,14 @@ export default function Hero({ data, linkedin }) {
 
         <div className="mx-auto flex w-full max-w-[22rem] justify-center lg:justify-end">
           <div className="relative isolate w-full rounded-2xl border border-border bg-card p-6 shadow-none">
-            <div
-              className="aspect-[4/5] w-full rounded-2xl border border-border bg-cover bg-center"
-              style={{ backgroundImage: `url("${data.image.src}")` }}
-              aria-label={data.image.alt}
+            <img
+              className="aspect-[4/5] w-full rounded-2xl border border-border object-cover"
+              src={data.image.src}
+              alt={data.image.alt}
+              width={data.image.width}
+              height={data.image.height}
+              fetchPriority="high"
+              decoding="async"
             />
             {linkedin && (
               <a

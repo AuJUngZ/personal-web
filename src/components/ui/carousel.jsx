@@ -19,6 +19,7 @@ function useCarousel() {
 
 function Carousel({
   orientation = "horizontal",
+  enabled = true,
   opts,
   setApi,
   plugins,
@@ -76,7 +77,7 @@ function Carousel({
   return (
     <CarouselContext.Provider
       value={{
-        carouselRef,
+        carouselRef: enabled ? carouselRef : undefined,
         api: api,
         opts,
         orientation:

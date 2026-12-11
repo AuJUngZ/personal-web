@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router";
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeHighlight from "rehype-highlight";
@@ -16,9 +16,10 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import MermaidDiagram from "@/components/MermaidDiagram";
 import blogsData from "@/data/blogs.json";
 import "highlight.js/styles/github-dark.css";
+
+const MermaidDiagram = lazy(() => import("@/components/MermaidDiagram"));
 
 export default function BlogPost() {
   const { slug } = useParams();
@@ -301,7 +302,11 @@ export default function BlogPost() {
 
                 if (isMermaid) {
                   const chart = codeNode.children?.[0]?.value ?? "";
-                  return <MermaidDiagram chart={chart} />;
+                  return (
+                    <Suspense fallback={<pre>{chart}</pre>}>
+                      <MermaidDiagram chart={chart} />
+                    </Suspense>
+                  );
                 }
 
                 return (
